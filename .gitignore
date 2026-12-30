@@ -1,0 +1,2 @@
+# Nested clone paths (each repo declares its path in .github/.location.yml on GitHub).
+# Example: location /.codebases/.ordin-server/.container-files → gitignore: .codebases/.ordin-server/.container-files
